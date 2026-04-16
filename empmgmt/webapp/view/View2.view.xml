@@ -1,0 +1,27 @@
+<mvc:View controllerName="empmgmt.controller.View2" xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m">
+    <Page
+        id="page2"
+        title="Employee Details"
+        showNavButton="true"
+        navButtonPress=".onNavBack">
+ 
+        <List inset="true">
+            <StandardListItem title="Employee ID" description="{Empid}" />
+            <StandardListItem title="First Name" description="{Fname}" />
+            <StandardListItem title="Last Name" description="{Lname}" />
+            <StandardListItem title="Title" description="{Title}" />
+            <StandardListItem title="City" description="{City}" />
+            <StandardListItem
+                            title="DOB"
+                            description="{
+                                path: 'Dob',
+                                type: 'sap.ui.model.type.Date',
+                                formatOptions: {
+                                    pattern: 'dd-MM-yyyy'
+                                }
+                            }" />
+            <StandardListItem title="Address" description="{Address}" />
+            <StandardListItem title="Notes" description="{Notes}" />
+        </List>
+    </Page>
+</mvc:View>

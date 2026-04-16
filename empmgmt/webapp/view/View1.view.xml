@@ -1,0 +1,28 @@
+<mvc:View controllerName="empmgmt.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+
+    <Table id="table1" items="{/EmployeeSet}" mode="SingleSelectLeft">
+    <columns>
+        <Column><Text text="EmployeeID"/></Column>
+        <Column><Text text="First Name"/></Column>
+        <Column><Text text="Last Name"/></Column>
+        <Column><Text text="Title"/></Column>
+        <Column><Text text="City"/></Column>
+    </columns>
+    <items>
+        <ColumnListItem type="Navigation" press=".onEmpSelect">
+            <cells>
+                <Text text="{Empid}"/>
+                <Text text="{Fname}"/>
+                <Text text="{Lname}"/>
+                <Text text="{Title}"/>
+                <Text text="{City}"/>
+            </cells>
+        </ColumnListItem>
+    </items>
+</Table>
+
+    </Page>
+</mvc:View>
